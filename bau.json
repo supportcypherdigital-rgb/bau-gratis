@@ -1,8 +1,8 @@
 {
-  "versao": "2.4",
-  "novidades": "- Tema escuro\n- Prévia com fotos do jogo ao passar o mouse\n- Aba de notícias\n- Atualização por aqui mesmo",
-  "instalador": "https://raw.githubusercontent.com/supportcypherdigital-rgb/bau-gratis/main/versoes/Instalar-BauGratis-2.4.exe",
-  "sha256": "7755e5e17c64c158c9898e3730c7a74380d24739758eb56c423ed52283ea4d2d",
+  "versao": "2.6.0",
+  "novidades": "- Instalador novo, no formato do Windows\n- Versão nova agora abre o site para baixar",
+  "instalador": "https://raw.githubusercontent.com/supportcypherdigital-rgb/bau-gratis/main/msi/BauGratis-2.6.0.msi",
+  "sha256": "dee102e473a14f3c37cf1638bf5360d8a6dcf853e86a42cf24471cbf2336a62d",
   "abrem": [
     "3887",
     "3555",
