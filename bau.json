@@ -1,0 +1,9 @@
+{
+  "versao": "2.4",
+  "novidades": "- Tema escuro\n- Prévia com fotos do jogo ao passar o mouse\n- Aba de notícias\n- Atualização por aqui mesmo",
+  "instalador": "https://github.com/supportcypherdigital-rgb/bau-gratis/releases/download/v2.4/Instalar-BauGratis.exe",
+  "sha256": "c94dd40a479cd5b5095d9816b8b7274680e35efdc9cc3bcb87b9b46b19ba6a48",
+  "abrem": ["3887", "3555", "3919"],
+  "nao_abrem": ["3876", "3877", "3886", "3915"],
+  "avisos": []
+}
