@@ -1,8 +1,6 @@
 {
-  "versao": "2.6.0",
-  "novidades": "- Instalador novo, no formato do Windows\n- Versão nova agora abre o site para baixar",
-  "instalador": "https://raw.githubusercontent.com/supportcypherdigital-rgb/bau-gratis/main/msi/BauGratis-2.6.0.msi",
-  "sha256": "dee102e473a14f3c37cf1638bf5360d8a6dcf853e86a42cf24471cbf2336a62d",
+  "versao": "3.0.0",
+  "novidades": "- O Baú Grátis agora abre direto no navegador\n- Não precisa mais instalar nada\n- Funciona também no celular",
   "abrem": [
     "3887",
     "3555",
