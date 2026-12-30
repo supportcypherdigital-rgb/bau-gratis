@@ -2,7 +2,7 @@
 
 Programa para Windows que mostra os jogos pagos que estão de graça agora na Epic Games e na Steam.
 
-**[Baixar o instalador](https://anovfgsxhqykuwozxmhj.supabase.co/functions/v1/bau-gratis?baixar)** (Windows 10 e 11)
+**[Baixar o instalador](https://bau.cypherdigital.com.br/baixar)** (Windows 10 e 11)
 
 - Prévia com fotos e resumo ao passar o mouse no jogo
 - Aba de notícias
